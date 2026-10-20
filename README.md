@@ -1,5 +1,21 @@
 # flutter_html_to_pdf_plus
 
+## iOS scene support in this fork
+
+This fork fixes native conversion crashes in applications using scene-owned
+windows. The iOS converter resolves the foreground scene's key window safely,
+uses WebKit navigation completion, and returns recoverable Flutter errors for
+invalid arguments, missing windows, HTML read/load failures, renderer termination,
+timeouts, empty documents, and PDF write failures.
+
+Each conversion uses a distinct temporary output file. Overlapping conversions
+return `conversion_busy`. Temporary WebViews are removed on completion, use a
+nonpersistent data store, and do not execute document JavaScript. The iOS
+deployment minimum is 13.0. Android and macOS retain upstream behavior.
+
+Native changes require a full application rebuild after resolving dependencies
+and installing iOS pods. Hot reload does not install the converter fix.
+
 [![pub package](https://img.shields.io/pub/v/flutter_html_to_pdf_plus.svg)](https://pub.dartlang.org/packages/flutter_html_to_pdf_plus)
 
 Flutter plugin for generating PDF files from HTML content with support for custom document sizes, orientations, and margins. Works on both Android and iOS.
