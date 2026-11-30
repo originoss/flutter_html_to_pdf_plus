@@ -2,15 +2,15 @@
 
 ### New features
 
-- Add UiScene Support
-- Add Swift PM Support
-- Cocoapods is still supported
+- Add Swift PM Support with cocoapods compatability
+- Add UiScene to example app
+
+### Bug fixes
+- Fixes crash due to force-unwrap of null window on apps using UiScene
 
 ### SDK Changes
-- Update minimum Dart sdk to `>= 3.10.0`
-- Update minimum Flutter version to `>= 3.38.0`
-
-Please use version `0.4.0` if you are still on Flutter `< 3.38.0` as it won't have the UIScene APIs so the plugin will not work.
+- Update minimum Dart SDK to `>= 3.3.0`
+- Update minimum Flutter SDK to `>= 3.19.0`
 
 # 0.4.0
 
