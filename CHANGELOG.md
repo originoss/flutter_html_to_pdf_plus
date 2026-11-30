@@ -1,3 +1,17 @@
+# 0.5.0
+
+### New features
+
+- Add Swift PM Support with cocoapods compatability
+- Add UiScene to example app
+
+### Bug fixes
+- Fixes crash due to force-unwrap of null window on apps using UiScene
+
+### SDK Changes
+- Update minimum Dart SDK to `>= 3.3.0`
+- Update minimum Flutter SDK to `>= 3.19.0`
+
 # 0.4.0
 
 ### New features
