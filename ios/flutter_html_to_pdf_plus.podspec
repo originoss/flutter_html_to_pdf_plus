@@ -13,7 +13,7 @@ A Flutter plugin for generating PDF documents from HTML code templates
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Origin OSS' => 'email@example.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'Classes/**/*.{h,m}', 'flutter_html_to_pdf_plus/Sources/flutter_html_to_pdf_plus/**/*.swift'
   s.public_header_files = 'Classes/**/*.h'
   s.dependency 'Flutter'
   s.swift_version = '5.0'

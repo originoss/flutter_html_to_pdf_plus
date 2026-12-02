@@ -4,6 +4,10 @@ import Flutter
 import UIKit
 import WebKit
 
+#if SWIFT_PACKAGE
+// Match the class name used by Flutter's Objective-C plugin registrant.
+@objc(FlutterHtmlToPdfPlugin)
+#endif
 public class SwiftFlutterHtmlToPdfPlugin: NSObject, FlutterPlugin, WKNavigationDelegate {
     private var webView: WKWebView?
     private var pendingResult: FlutterResult?

@@ -13,12 +13,11 @@ return `conversion_busy`. Temporary WebViews are removed on completion, use a
 nonpersistent data store, and do not execute document JavaScript. The iOS
 deployment minimum is 13.0. Android and macOS retain upstream behavior.
 
-Native changes require a full application rebuild after resolving dependencies
-and installing iOS pods. Hot reload does not install the converter fix.
+Native changes require a full application rebuild after resolving dependencies.
 
 [![pub package](https://img.shields.io/pub/v/flutter_html_to_pdf_plus.svg)](https://pub.dartlang.org/packages/flutter_html_to_pdf_plus)
 
-Flutter plugin for generating PDF files from HTML content with support for custom document sizes, orientations, and margins. Works on both Android and iOS.
+Flutter plugin for generating PDF files from HTML content with support for custom document sizes, orientations, and margins. Works on Android, iOS, and macOS.
 
 ## Features
 
@@ -28,11 +27,23 @@ Flutter plugin for generating PDF files from HTML content with support for custo
 - Portrait and landscape orientations
 - **RTL (Right-to-Left) text direction support**
 - Customizable page margins
-- Support for both Android and iOS
+- Support for Android, iOS, and macOS
 - Support for web images and local images
 - Returns both File object and byte data
 
 ## Usage
+
+### Apple platform setup
+
+Flutter 3.41 and later can build this plugin with Swift Package Manager on iOS
+13.0+ and macOS 10.15+. Flutter enables Swift Package Manager by default as of
+3.44 and integrates the plugin during the app build. Add the plugin through
+`pubspec.yaml` as usual. Your version of Xcode may require a higher deployment
+target for the app.
+
+CocoaPods remains supported. For Flutter versions earlier than 3.41, use
+CocoaPods and disable Swift Package Manager if your app has enabled it. See the
+[Flutter Swift Package Manager setup guide](https://docs.flutter.dev/packages-and-plugins/swift-package-manager/for-app-developers).
 
 ### From a raw HTML content
 
