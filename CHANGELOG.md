@@ -1,3 +1,7 @@
+# Unreleased
+
+- Add Swift Package Manager support for iOS and macOS while retaining CocoaPods support.
+
 # 0.4.0
 
 ### New features
